@@ -15,3 +15,5 @@ Be wary of this^
 To join domain, use these credentials: 
 Administrator 
 ChampHarry!
+
+harrison.northrup-loc
