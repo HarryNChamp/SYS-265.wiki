@@ -19,4 +19,6 @@ To join domain, use these credentials:
 Administrator 
 ChampHarry!
 
+To sign into Domain account on mgmt: use Administrator@harrison.local as username, then AD01's password
+
 harrison.northrup-loc
