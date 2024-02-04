@@ -6,4 +6,4 @@ MGMT01 password: ChampHarry!!
 To invoke powershell on ad01, type "powershell"
 To install AD-Domain-Services, type: "Install-WindowsFeature AD-Domain-Services -IncludeManagementTools
 
-AD01-HARRISONNO
+AD01-HARRISON
