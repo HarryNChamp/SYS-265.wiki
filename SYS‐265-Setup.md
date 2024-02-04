@@ -8,6 +8,9 @@ To install AD-Domain-Services, type: "Install-WindowsFeature AD-Domain-Services 
 
 Accidentally named AD02 "AD01-HARRISON" so I'm just gonna roll with it
 
+![image](https://github.com/HarryNChamp/SYS-265/assets/112408779/aa410abf-e4af-4309-a781-2e7bd30eb14d)
+Wary of this^
+
 To join domain, use these credentials: 
 Administrator 
 ChampHarry!
