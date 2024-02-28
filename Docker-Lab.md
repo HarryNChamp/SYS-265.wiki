@@ -9,3 +9,6 @@ One Liner for Chrome installation:
 
 -Pulled from https://gist.github.com/timothywarner/5de320a3c648bd9346af8cdbd4db8d14
 
+Resources used to download docker were as such:
+https://www.digitalocean.com/community/tutorials/how-to-install-and-use-docker-on-ubuntu-20-04
+
