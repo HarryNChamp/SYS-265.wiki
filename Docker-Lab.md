@@ -23,7 +23,30 @@ To add our docker to the realm, we'll run these commands:
 Then, we'll run these few commands to install all the tools needed to communicate with the domain.
 
 `sudo apt install sssd sssd-tools libnss-sss libpam-sss adcli samba-common-bin oddjob oddjob- mkhomedir packagekit`
+
 `sudo realm join harrison.local`
+
+Test connectivity by sshing in (ssh harrison@docker01-harrison) and by pinging champlain.edy and google
+
+To actually install the docker, follow this guide:
+
+https://www.digitalocean.com/community/tutorials/how-to-install-and-use-docker-on-ubuntu-20-04
+
+then, we'll mod our user using:
+`sudo usermod -aG docker harrison`
+
+and we'll check the results with:
+`su - harrison`
+`groups`
+
+To confirm docker is running, we can run:
+`docker version`
+
+To install docker compose, run the following:
+`sudo curl -L "https://github.com/docker/compose/releases/download/1.29.2/docker-compose-$(uname -s)-$(uname -m)" -o /usr/local/bin/docker-compose`
+
+`sudo chmod +x /usr/local/bin/docker-compose`
+`docker-compose --version`
 
 One Liner for Chrome installation:
 `$Path = $env:TEMP; $Installer = 'chrome_installer.exe'; Invoke-WebRequest -Uri 'http://dl.google.com/chrome/install/375.126/chrome_installer.exe' -OutFile $Path\$Installer; Start-Process -FilePath $Path\$Installer -Args '/silent /install' -Verb RunAs -Wait; Remove-Item -Path $Path\$Installer`
