@@ -22,7 +22,7 @@ To add our docker to the realm, we'll run these commands:
 
 Then, we'll run these few commands to install all the tools needed to communicate with the domain.
 
-`sudo apt install sssd sssd-tools libnss-sss libpam-sss adcli samba-common-bin oddjob `oddjob- mkhomedir packagekit`
+`sudo apt install sssd sssd-tools libnss-sss libpam-sss adcli samba-common-bin oddjob oddjob- mkhomedir packagekit`
 `sudo realm join harrison.local`
 
 One Liner for Chrome installation:
