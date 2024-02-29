@@ -1,4 +1,4 @@
-Just like every other system on our network, we need to 
+Just like every other system on our network, we need to configure network system, DNS records, hostname, domain suffix, named sudo user, & disable remote root SSH 
 
 When we are setting up a non gui ubuntu system, we have to make network setting changes via files. 
 We can do so by using these strings
