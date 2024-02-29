@@ -1,3 +1,5 @@
+# Docker Lab
+
 Just like every other system on our network, we need to configure network system, DNS records, hostname, domain suffix, named sudo user, & disable remote root SSH 
 
 On a fresh Linux system, always run `sudo apt-get update`
@@ -81,39 +83,13 @@ One Liner for Chrome installation:
 We used this github for the specifications of our docker setup
 https://github.com/docker/awesome-compose/tree/master/wordpress-mysql
 
-sudo vi compose.yml to edit the compose configs. Copy all of this to it:
+sudo vi compose.yml to edit the compose configs. This is what it looked like:
+![image](https://github.com/HarryNChamp/SYS-265/assets/112408779/bbb849fd-4c9e-4e23-9d7c-ebf223abaec5)
 
-`services:
-  db:
-    # We use a mariadb image which supports both amd64 & arm64 architecture
-    image: mariadb:10.6.4-focal
-    # If you really want to use MySQL, uncomment the following line
-    #image: mysql:8.0.27
-    command: '--default-authentication-plugin=mysql_native_password'
-    volumes:
-      - db_data:/var/lib/mysql
-    restart: always
-    environment:
-      - MYSQL_ROOT_PASSWORD=somewordpress
-      - MYSQL_DATABASE=wordpress
-      - MYSQL_USER=wordpress
-      - MYSQL_PASSWORD=wordpress
-    expose:
-      - 3306
-      - 33060
-  wordpress:
-    image: wordpress:latest
-    ports:
-      - 80:80
-    restart: always
-    environment:
-      - WORDPRESS_DB_HOST=db
-      - WORDPRESS_DB_USER=wordpress
-      - WORDPRESS_DB_PASSWORD=wordpress
-      - WORDPRESS_DB_NAME=wordpress
-volumes:
-  db_data:`
+Then, all the rest can be done on WordPress!
 
+    
+## Wrap up
 Resources used to download docker were as such:
 https://www.digitalocean.com/community/tutorials/how-to-install-and-use-docker-on-ubuntu-20-04
 
