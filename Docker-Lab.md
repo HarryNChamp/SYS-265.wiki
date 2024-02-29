@@ -1,5 +1,14 @@
 Network config for Ubuntu system.
 
+When we are setting up a non gui ubuntu system, we have to make network setting changes via files. 
+We can do so by using these strings
+`cd ~`
+`cd /etc/netplan`
+`sudo vi /etc/hostname` 
+This will get us to the directory we need to reach.
+
+the actual file we're editing is:
+`sudo vi /etc/hosts`
 ![image](https://github.com/HarryNChamp/SYS-265/assets/112408779/23600688-fec2-477e-8596-6290e5033f6c)
 
 sudo vi /etc/hostname will allow us to change the hostname of the system on ubuntu.
