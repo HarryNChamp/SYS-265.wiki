@@ -1,5 +1,7 @@
 Just like every other system on our network, we need to configure network system, DNS records, hostname, domain suffix, named sudo user, & disable remote root SSH 
 
+On a fresh Linux system, always run `sudo apt-get update`
+
 When we are setting up a non gui ubuntu system, we have to make network setting changes via files. 
 We can do so by using these strings
 `cd ~`
@@ -12,6 +14,16 @@ the actual file we're editing is:
 ![image](https://github.com/HarryNChamp/SYS-265/assets/112408779/23600688-fec2-477e-8596-6290e5033f6c)
 
 sudo vi /etc/hostname will allow us to change the hostname of the system on ubuntu.
+
+To add our docker to the realm, we'll run these commands:
+
+`sudo apt-get install realmd`
+`realm discover harrison.local`
+
+Then, we'll run these few commands to install all the tools needed to communicate with the domain.
+
+`sudo apt install sssd sssd-tools libnss-sss libpam-sss adcli samba-common-bin oddjob `oddjob- mkhomedir packagekit`
+`sudo realm join harrison.local`
 
 One Liner for Chrome installation:
 `$Path = $env:TEMP; $Installer = 'chrome_installer.exe'; Invoke-WebRequest -Uri 'http://dl.google.com/chrome/install/375.126/chrome_installer.exe' -OutFile $Path\$Installer; Start-Process -FilePath $Path\$Installer -Args '/silent /install' -Verb RunAs -Wait; Remove-Item -Path $Path\$Installer`
