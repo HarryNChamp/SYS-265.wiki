@@ -12,3 +12,4 @@ One Liner for Chrome installation:
 Resources used to download docker were as such:
 https://www.digitalocean.com/community/tutorials/how-to-install-and-use-docker-on-ubuntu-20-04
 
+WordPress password: HarryPressChamp26
