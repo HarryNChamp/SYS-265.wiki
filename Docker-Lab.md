@@ -1,4 +1,4 @@
-Network config for Ubuntu system.
+Just like every other system on our network, we need to 
 
 When we are setting up a non gui ubuntu system, we have to make network setting changes via files. 
 We can do so by using these strings
