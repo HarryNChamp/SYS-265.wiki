@@ -16,7 +16,7 @@ Accidentally named AD02 "AD01-HARRISON" so I'm just gonna roll with it
 
 To join domain, use these credentials: 
 Administrator 
-ChampHarry!
+ChampHarry!!
 
 To sign into Domain account on mgmt: use Administrator@harrison.local as username, then AD01's password
 
