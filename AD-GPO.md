@@ -5,3 +5,5 @@ AD commands:
 `Remove-ADORganizationalUnit -Identity 'OU=Test OU,DC=harrison,DC=local'`
 
 `get-ADOrganizationalUnit -Identity "OU=Test OU,DC=harrison,DC=local" | set-ADOrganizationalUnit –ProtectedFromAccidentalDeletion $false`
+
+`Remove-ADOrganizationalUnit -Identity "OU=Test OU,DC=harrison,DC=local"`
